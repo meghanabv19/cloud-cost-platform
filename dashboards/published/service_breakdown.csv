@@ -1,10 +1,7 @@
 platform,service,unit,quantity,cost,line_items,first_seen,last_seen
-duckdb,storage,rows,16.0,,1.0,2026-12-31,2026-12-31
-duckdb,storage,tables,2.0,,1.0,2026-12-31,2026-12-31
-duckdb,storage,MB,0.0117,,1.0,2026-12-31,2026-12-31
-github,actions,Minutes,407.0,0.0,6.0,2026-07-01,2026-12-01
-github,codespaces,Hours,0.51199,0.0,1.0,2026-07-01,2026-07-01
-github,actions,GigabyteHours,0.162398147,0.0,5.0,2026-08-01,2026-12-01
-github,codespaces,GigabyteHours,0.001681243,0.0,2.0,2026-07-01,2026-08-01
-supabase,supabase,requests,0.0,,1.0,2026-12-31,2026-12-31
-vercel,plan:hobby,projects,1.0,0.0,1.0,2026-12-31,2026-12-31
+duckdb,storage,rows,3.0,,1.0,2027-01-01,2027-01-01
+duckdb,storage,tables,2.0,,1.0,2027-01-01,2027-01-01
+duckdb,storage,MB,0.0117,,1.0,2027-01-01,2027-01-01
+github,actions,GigabyteHours,0.000920069,0.0,1.0,2027-01-01,2027-01-01
+supabase,supabase,requests,0.0,,1.0,2027-01-01,2027-01-01
+vercel,plan:hobby,projects,1.0,0.0,1.0,2027-01-01,2027-01-01
