@@ -1,5 +1,5 @@
 platform,active_days,first_seen,last_seen,total_cost,is_metric_only,currency
 github,1,2027-01-01,2027-01-01,0.0,False,USD
-vercel,1,2027-01-01,2027-01-01,0.0,False,USD
-duckdb,1,2027-01-01,2027-01-01,,True,USD
-supabase,1,2027-01-01,2027-01-01,,True,USD
+vercel,1,2027-01-02,2027-01-02,0.0,False,USD
+duckdb,1,2027-01-02,2027-01-02,,True,USD
+supabase,1,2027-01-02,2027-01-02,,True,USD

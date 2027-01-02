@@ -1,7 +1,8 @@
 platform,application,service,unit,quantity,cost,line_items,last_seen
-duckdb,usage_facts,storage,rows,3.0,,1,2027-01-01
-duckdb,warehouse,storage,tables,2.0,,1,2027-01-01
-duckdb,warehouse,storage,MB,0.0117,,1,2027-01-01
-github,cloud-cost-platform,actions,GigabyteHours,0.000920069,0.0,1,2027-01-01
-supabase,api-requests,supabase,requests,0.0,,1,2027-01-01
-vercel,account,plan:hobby,projects,1.0,0.0,1,2027-01-01
+duckdb,usage_facts,storage,rows,4.0,,1,2027-01-02
+duckdb,warehouse,storage,tables,2.0,,1,2027-01-02
+duckdb,warehouse,storage,MB,0.0117,,1,2027-01-02
+github,cloud-cost-platform,actions,Minutes,1.0,0.0,1,2027-01-01
+github,cloud-cost-platform,actions,GigabyteHours,0.002272159,0.0,1,2027-01-01
+supabase,api-requests,supabase,requests,0.0,,1,2027-01-02
+vercel,account,plan:hobby,projects,1.0,0.0,1,2027-01-02
